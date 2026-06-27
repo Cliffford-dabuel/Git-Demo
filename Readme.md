@@ -1,0 +1,1 @@
+aku mau makan nasi goreng jir
